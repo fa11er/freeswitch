@@ -20,6 +20,7 @@
 *.lib
 *.obj
 *.idb
+.idea
 *.res
 *.exp
 *.exe
